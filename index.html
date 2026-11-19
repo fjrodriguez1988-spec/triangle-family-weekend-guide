@@ -401,7 +401,7 @@
     </div>
     <span class="tagline">This week's family fun — free &amp; cheap!</span>
     <h1>Triangle Family Weekend Guide</h1>
-    <div class="dates">November 6–8, 2026</div>
+    <div class="dates">November 20–22, 2026</div>
     <p class="intro">A running list of things to do with the kids around Raleigh, Cary, Wendell, and the rest of the Triangle — every price is spelled out, and every event links out in case you need to grab a ticket. Also keeping an eye out for NC State sports and NC State Latinx Alumni Network events each week — those are marked with the wolf icon, and anything needing advance sign-up is flagged "Pre-register."</p>
     <div class="jumpnav">
       <a href="#fri">Friday →</a>
@@ -412,17 +412,17 @@
   </div>
 
   <section class="day" id="fri">
-    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Friday, Nov 13</div>
+    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Friday, Nov 20</div>
     <div class="events" id="events-fri"></div>
   </section>
 
   <section class="day" id="sat">
-    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Saturday, Nov 14</div>
+    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Saturday, Nov 21</div>
     <div class="events" id="events-sat"></div>
   </section>
 
   <section class="day" id="sun">
-    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Sunday, Nov 15</div>
+    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Sunday, Nov 22</div>
     <div class="events" id="events-sun"></div>
   </section>
 
@@ -473,36 +473,33 @@
   // FRIDAY/SATURDAY/SUNDAY below, even if the date matches — they only ever
   // appear in NC_STATE_AHEAD further down, cat: "wolfpack".
   const FRIDAY = [
-    { cat: "play", name: "Moonlight in the Garden", start: "2026-11-13T17:30", end: "2026-11-13T21:00", time: "5:30pm", loc: "JC Raulston Arboretum, Raleigh", cost: "$20 (members/students), $30 (general), $5 (children 12 and under)",
-      desc: "Evening stroll through beautifully lit gardens with family-friendly activities.",
-      link: "https://raleighmomclub.com/events/moonlight-in-the-garden-jc-raulston", linkLabel: "Event info →" },
-    { cat: "festival", name: "Fall Fest: Creative Entrepreneurs", start: "2026-11-13T10:00", end: "2026-11-13T17:00", time: "10am–5pm", loc: "Hi-Wire Brewing, Durham", cost: "Free",
-      desc: "Local makers, crafts, food, and family activities celebrating creative businesses.",
-      link: "https://raleighmomclub.com/events/fall-fest-creative-entrepreneurs", linkLabel: "Event info →" }
+    { cat: "festival", name: "Salem Baptist Preschool Holiday Market (Day 1)", start: "2026-11-20T09:00", end: "2026-11-20T15:00", time: "9am–3pm", loc: "Salem Baptist Church, Apex", cost: "Free",
+      desc: "50+ local vendors, holiday shops, bake sale, raffle, and free hot coffee. Free pictures with Santa on Saturday.",
+      link: "https://raleighmomclub.com/events/salem-baptist-preschool-holiday-market", linkLabel: "Event info →" },
+    { cat: "play", name: "Waverly Tree Lighting", start: "2026-11-20T17:00", end: "2026-11-20T19:00", time: "5–7pm (approx)", loc: "Waverly Place, Cary", cost: "Free",
+      desc: "Holiday tree lighting with festive activities and family fun.",
+      link: "https://raleighmomclub.com/events/waverly-tree-lighting-2026", linkLabel: "Event info →" }
   ]
 
   const SATURDAY = [
-    { cat: "market", name: "Kids Marker's Market at Grasshopper Farm", start: "2026-11-14T11:00", end: "2026-11-14T14:00", time: "11am–2pm", loc: "Grasshopper Farms, Knightdale", cost: "Free",
-      desc: "Local makers market featuring kids' crafts, activities, and family fun.",
-      link: "https://raleighmomclub.com/events/markers-market-at-grasshopper-farm", linkLabel: "Event info →" },
-    { cat: "festival", name: "Rolesville Fall FunFest", start: "2026-11-14T11:00", end: "2026-11-14T16:00", time: "11am–4pm", loc: "Redford Place Park, Rolesville", cost: "Free",
-      desc: "Family festival with activities, food, crafts, and entertainment.",
-      link: "https://raleighmomclub.com/events/rolesville-fall-funfest-nov-14", linkLabel: "Event info →" }
+    { cat: "festival", name: "Salem Baptist Preschool Holiday Market (Day 2)", start: "2026-11-21T09:00", end: "2026-11-21T15:00", time: "9am–3pm", loc: "Salem Baptist Church, Apex", cost: "Free",
+      desc: "50+ vendors, bake sale, raffle, coffee. FREE pictures with Santa, free kids zone, and pop-up barre class!",
+      link: "https://raleighmomclub.com/events/salem-baptist-preschool-holiday-market", linkLabel: "Event info →" },
+    { cat: "festival", name: "Durham Children's Business Fair", start: "2026-11-21T11:00", end: "2026-11-21T15:00", time: "11am–3pm", loc: "Durham Armory, Durham", cost: "Check organizer",
+      desc: "Kids learn about entrepreneurship with interactive booths and activities.",
+      link: "https://raleighmomclub.com/events/durham-childrens-business-fair", linkLabel: "Event info →" },
+    { cat: "play", name: "NC Chinese Lantern Festival", start: "2026-11-21T18:00", end: "2026-11-21T22:00", time: "6pm–10pm", loc: "Koka Booth Amphitheatre, Cary", cost: "Free",
+      desc: "Brilliant lantern displays with family activities. Part of a festival running through January 10.",
+      link: "https://raleighmomclub.com/events/nc-chinese-lantern-festival-cary", linkLabel: "Event info →" }
   ]
 
   const SUNDAY = [
-    { cat: "play", name: "Little Fentonian Skate the Square", start: "2026-11-15T10:00", end: "2026-11-15T11:00", time: "10am–11am", loc: "Fenton Square, Cary", cost: "$18 (adult), $12 (child)",
-      desc: "Ice skating at Fenton's outdoor skate square with family fun.",
-      link: "https://raleighmomclub.com/events/little-fentonian-skate-the-square", linkLabel: "Event info →" },
-    { cat: "market", name: "Sunday Funday Market", start: "2026-11-15T11:00", end: "2026-11-15T15:00", time: "11am–3pm", loc: "Rebus Works, Raleigh", cost: "Free",
-      desc: "Local makers market with crafts, food, and family activities.",
-      link: "https://raleighmomclub.com/events/sunday-funday-market", linkLabel: "Event info →" },
-    { cat: "festival", name: "Chestnut Carnival at The Plant in Pittsboro", start: "2026-11-15T12:00", end: "2026-11-15T18:00", time: "12pm–6pm", loc: "The Plant, Pittsboro", cost: "Free",
-      desc: "Fall carnival with games, food, crafts, and family entertainment.",
-      link: "https://raleighmomclub.com/events/chestnut-carnival-at-the-plant-in-pittsboro", linkLabel: "Event info →" },
-    { cat: "play", name: "Pumpkin and Play Fall Fest", start: "2026-11-15T11:00", end: "2026-11-15T17:00", time: "11am–5pm", loc: "Giggles Drop In Childcare, Raleigh", cost: "Free",
-      desc: "Fall festival with games, activities, and family fun.",
-      link: "https://raleighmomclub.com/events/pumpkin-and-play-fall-fest", linkLabel: "Event info →" }
+    { cat: "play", name: "Family Fun Sunday Series — Grey Seal Puppets", start: "2026-11-22T14:00", end: "2026-11-22T15:30", time: "2–3:30pm", loc: "Drakeford Library Complex, Carrboro", cost: "Free",
+      desc: "Interactive puppet show \"The Emperor's New Clothes\" followed by family activities. Perfect rainy-day option.",
+      link: "https://raleighmomclub.com/events/family-fun-sunday-series-grey-seal-puppets-in-the-emperors-new-clothes", linkLabel: "Event info →" },
+    { cat: "play", name: "JazzLive with Lenore Raphael and Friends", start: "2026-11-22T16:00", end: "2026-11-22T17:30", time: "4–5:30pm", loc: "The Halle Cultural Arts Center, Apex", cost: "Check organizer",
+      desc: "Live jazz performance with family-friendly atmosphere. Great indoor option.",
+      link: "https://raleighmomclub.com/events/jazzlive-with-lenore-raphael-and-friends", linkLabel: "Event info →" }
   ]
 
   // NC State sports + NC State Latinx Alumni Network events over the NEXT
@@ -510,18 +507,12 @@
   // appear, even if a date falls within this week's Fri/Sat/Sun. Never also
   // add one to FRIDAY/SATURDAY/SUNDAY above.
   const NC_STATE_AHEAD = [
-    { cat: "wolfpack", name: "NC State Women's Volleyball vs. Virginia Tech", date: "Fri, Nov 13", start: "2026-11-13T19:00", end: "2026-11-13T21:00", time: "7pm", loc: "James T. Valvano Arena, Reynolds Coliseum, Raleigh", cost: "Tickets available",
-      desc: "Home ACC volleyball match.",
-      link: "https://gopack.com/sports/womens-volleyball/schedule", linkLabel: "Tickets →", preReg: false },
-    { cat: "wolfpack", name: "NC State Men's Basketball vs. Troy", date: "Fri, Nov 13", start: "2026-11-13T19:00", end: "2026-11-13T21:00", time: "7pm", loc: "Lenovo Center, Raleigh", cost: "Tickets available",
-      desc: "Home game at the Lenovo Center.",
+    { cat: "wolfpack", name: "NC State Men's Basketball vs. Norfolk State", date: "Wed, Nov 25", start: "2026-11-25T19:00", end: "2026-11-25T21:00", time: "7pm", loc: "Lenovo Center, Raleigh", cost: "Tickets available",
+      desc: "Home game. Tickets via ACC Network Extra.",
       link: "https://gopack.com/sports/mens-basketball/schedule", linkLabel: "Tickets →", preReg: false },
-    { cat: "wolfpack", name: "NC State Football vs. Syracuse — Senior Day", date: "Sat, Nov 14", start: "2026-11-14T12:00", end: "2026-11-14T14:00", time: "Time TBA", loc: "Carter-Finley Stadium, Raleigh", cost: "Tickets available",
-      desc: "Home ACC game on Senior Day.",
-      link: "https://gopack.com/sports/football/schedule", linkLabel: "Tickets →", preReg: false },
-    { cat: "wolfpack", name: "NC State Women's Volleyball vs. Virginia", date: "Sun, Nov 15", start: "2026-11-15T13:00", end: "2026-11-15T15:00", time: "1pm", loc: "James T. Valvano Arena, Reynolds Coliseum, Raleigh", cost: "Tickets available",
-      desc: "Home ACC volleyball match.",
-      link: "https://gopack.com/sports/womens-volleyball/schedule", linkLabel: "Tickets →", preReg: false }
+    { cat: "wolfpack", name: "NC State Men's Basketball vs. Elon", date: "Sat, Nov 28", start: "2026-11-28T12:00", end: "2026-11-28T14:00", time: "12pm", loc: "Lenovo Center, Raleigh", cost: "Tickets available",
+      desc: "Home game. Tickets via ACC Network Extra.",
+      link: "https://gopack.com/sports/mens-basketball/schedule", linkLabel: "Tickets →", preReg: false }
   ];
 
   const TZ_OFFSET = "-04:00";
