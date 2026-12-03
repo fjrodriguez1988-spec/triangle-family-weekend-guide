@@ -412,17 +412,17 @@
   </div>
 
   <section class="day" id="fri">
-    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Friday, Nov 28</div>
+    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Friday, Dec 4</div>
     <div class="events" id="events-fri"></div>
   </section>
 
   <section class="day" id="sat">
-    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Saturday, Nov 29</div>
+    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Saturday, Dec 5</div>
     <div class="events" id="events-sat"></div>
   </section>
 
   <section class="day" id="sun">
-    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Sunday, Nov 30</div>
+    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Sunday, Dec 6</div>
     <div class="events" id="events-sun"></div>
   </section>
 
@@ -473,27 +473,78 @@
   // FRIDAY/SATURDAY/SUNDAY below, even if the date matches — they only ever
   // appear in NC_STATE_AHEAD further down, cat: "wolfpack".
   const FRIDAY = [
-    { cat: "play", name: "Twinkling Trails with Santa at Glitter Hooves Farm", start: "2026-11-27T17:00", end: "2026-11-27T19:00", time: "5–7pm", loc: "Glitter Hooves & Fairy Tails Farm, Kittrell", cost: "$15 per person (3+), $50 family, under 3 free",
-      desc: "Holiday trails with Santa and festive farm activities. Opening night of the season!",
-      link: "https://raleighmomclub.com/events/twinkling-trails-with-santa", linkLabel: "Find details →" },
-    { cat: "festival", name: "Grasshopper Farm's Christmas Wonderland Opening Weekend", start: "2026-11-27T17:30", end: "2026-11-27T21:00", time: "5:30pm–9pm", loc: "Grasshopper Farms, Knightdale", cost: "$15.99",
-      desc: "Holiday lights and seasonal activities to kick off the Christmas season.",
-      link: "https://raleighmomclub.com/events/opening-weekend-of-grasshopper-farms-christmas-wonderland", linkLabel: "Event info →" }
+    { cat: "festival", name: "19th Annual St. Nicholas European Christmas Market", start: "2026-12-04T10:00", end: "2026-12-04T17:00", time: "10am–5pm", loc: "Raleigh", cost: "Free",
+      desc: "European-style Christmas market with vendor goods and holiday cheer.",
+      link: "https://raleighmomclub.com/events/st-nicholas-european-christmas-market-2026", linkLabel: "Find details →" },
+    { cat: "play", name: "Jurassic Quest", start: "2026-12-04T13:00", end: "2026-12-04T18:00", time: "1–6pm", loc: "NC State Fairgrounds, Raleigh", cost: "$26",
+      desc: "Dinosaur-themed adventure park with interactive displays and activities.",
+      link: "https://raleighmomclub.com/events/jurassic-quest-raleigh", linkLabel: "Find details →" },
+    { cat: "festival", name: "Apex Tree Lighting and Christmas Parade", start: "2026-12-04T16:30", end: "2026-12-04T19:00", time: "4:30–7pm", loc: "Apex", cost: "Free",
+      desc: "Community tree lighting ceremony followed by holiday parade.",
+      link: "https://raleighmomclub.com/events/apex-tree-lighting-ceremony", linkLabel: "Find details →" },
+    { cat: "festival", name: "Light Up Main: Garner Annual Tree Lighting", start: "2026-12-04T17:00", end: "2026-12-04T20:00", time: "5–8pm", loc: "Downtown Garner", cost: "Free",
+      desc: "Downtown tree lighting celebration with community festive fun.",
+      link: "https://raleighmomclub.com/events/light-up-main-garner-annual-tree-lighting-2026", linkLabel: "Find details →" },
+    { cat: "play", name: "Wendell Wonderland", start: "2026-12-04T17:00", end: "2026-12-04T21:00", time: "5–9pm", loc: "Raleigh", cost: "Free",
+      desc: "Holiday lights and festive activities in the Wendell area.",
+      link: "https://raleighmomclub.com/events/wendell-wonderland", linkLabel: "Find details →" }
   ]
 
   const SATURDAY = [
-    { cat: "market", name: "Triangle Pop-Up's Handcrafted Holiday Market", start: "2026-11-28T11:00", end: "2026-11-28T16:00", time: "11am–4pm", loc: "Fenton Square, Cary", cost: "Free",
-      desc: "Local artisans and makers showcase handcrafted gifts. Open through December 19.",
-      link: "https://raleighmomclub.com/events/triangle-pop-ups-handcrafted-holiday-market-vr-102879", linkLabel: "Details →" },
-    { cat: "festival", name: "Hill Ridge Farms' Festival of Lights Opening Weekend", start: "2026-11-28T17:00", end: "2026-11-28T22:00", time: "Evening hours", loc: "703 Tarboro Road, Youngsville", cost: "Check organizer",
-      desc: "Festive holiday lights and seasonal activities to celebrate the season.",
-      link: "https://raleighmomclub.com/events/hill-ridge-farms-festival-of-lights-opening-weekend", linkLabel: "Find details →" }
+    { cat: "play", name: "Jurassic Quest", start: "2026-12-05T08:00", end: "2026-12-05T20:00", time: "8am–8pm", loc: "NC State Fairgrounds, Raleigh", cost: "$26",
+      desc: "Dinosaur adventure park open all day Saturday.",
+      link: "https://raleighmomclub.com/events/jurassic-quest-raleigh", linkLabel: "Learn more →" },
+    { cat: "festival", name: "Cary Tree Lighting Ceremony and Victorian Christmas", start: "2026-12-05T09:00", end: "2026-12-05T20:00", time: "9am–8pm", loc: "Cary", cost: "Free",
+      desc: "Holiday tree lighting with Victorian-themed Christmas celebration and activities.",
+      link: "https://raleighmomclub.com/events/cary-tree-lighting-ceremony-and-victorian-christmas", linkLabel: "Find details →" },
+    { cat: "market", name: "Scandinavian Christmas Fair", start: "2026-12-05T10:00", end: "2026-12-05T17:00", time: "10am–5pm", loc: "Raleigh", cost: "$10",
+      desc: "Scandinavian crafts, goods, and holiday traditions market.",
+      link: "https://raleighmomclub.com/events/scandinavian-christmas-fair", linkLabel: "Find details →" },
+    { cat: "festival", name: "Wilson Christmas Parade", start: "2026-12-05T11:00", end: "2026-12-05T12:30", time: "11am–12:30pm", loc: "Downtown Wilson", cost: "Free",
+      desc: "Holiday parade with floats, music, and Santa.",
+      link: "https://raleighmomclub.com/events/wilson-christmas-parade", linkLabel: "Find details →" },
+    { cat: "market", name: "Raleigh Retro Gamers' Holiday Market", start: "2026-12-05T12:00", end: "2026-12-05T17:00", time: "12–5pm", loc: "Raleigh", cost: "Free",
+      desc: "Retro gaming collectibles and holiday market.",
+      link: "https://raleighmomclub.com/events/raleigh-retro-gamers-holiday-market", linkLabel: "Find details →" },
+    { cat: "market", name: "Farm Holiday Craft Festival", start: "2026-12-05T12:00", end: "2026-12-05T16:00", time: "12–4pm", loc: "UNC Faculty Club, Durham", cost: "Free",
+      desc: "Handcrafted holiday items and festive crafts market.",
+      link: "https://raleighmomclub.com/events/farm-holiday-craft-festival", linkLabel: "Find details →" },
+    { cat: "market", name: "Dorothea Dix Teen Vender Holiday Market", start: "2026-12-05T14:00", end: "2026-12-05T17:00", time: "2–5pm", loc: "Fountain Plaza, Raleigh", cost: "Free",
+      desc: "Teen vendors showcase handmade holiday gifts and crafts.",
+      link: "https://raleighmomclub.com/events/dorothea-dix-teen-vender-holiday-market", linkLabel: "Find details →" },
+    { cat: "arts", name: "Cary Ballet Company - The Nutcracker", start: "2026-12-05T11:00", end: "2026-12-05T13:00", time: "11am", loc: "A.J. Fletcher Opera Theater, Raleigh", cost: "$41.47–$65.47",
+      desc: "Classic holiday ballet performance.",
+      link: "https://raleighmomclub.com/events/cary-ballet-company-the-nutcracker", linkLabel: "Get tickets →" }
   ]
 
   const SUNDAY = [
-    { cat: "festival", name: "5th Annual Kid's Holiday Craft Fair", start: "2026-11-29T14:30", end: "2026-11-29T17:00", time: "2:30pm", loc: "The Halle Cultural Arts Center, Apex", cost: "Free",
-      desc: "Holiday crafts, activities, and family-friendly fun for the season. A beloved community tradition!",
-      link: "https://raleighmomclub.com/events/kids-holiday-craft-fair-apex", linkLabel: "Details →" }
+    { cat: "play", name: "Jurassic Quest", start: "2026-12-06T09:00", end: "2026-12-06T17:00", time: "9am–5pm", loc: "NC State Fairgrounds, Raleigh", cost: "$26",
+      desc: "Dinosaur park open Sunday with interactive activities.",
+      link: "https://raleighmomclub.com/events/jurassic-quest-raleigh", linkLabel: "Learn more →" },
+    { cat: "market", name: "Woodlake Handmade Holiday", start: "2026-12-06T10:00", end: "2026-12-06T15:00", time: "10am–3pm", loc: "Raleigh", cost: "Free",
+      desc: "Handmade holiday goods and artisan crafts market.",
+      link: "https://raleighmomclub.com/events/woodlake-handmade-holiday", linkLabel: "Find details →" },
+    { cat: "market", name: "Cary Underground Market", start: "2026-12-06T12:00", end: "2026-12-06T16:00", time: "Noon–4pm", loc: "Bond Brothers Beer Company, Cary", cost: "Free",
+      desc: "Local artisan market and community gathering.",
+      link: "https://raleighmomclub.com/events/cary-underground-market", linkLabel: "Find details →" },
+    { cat: "market", name: "Holiday Market", start: "2026-12-06T13:00", end: "2026-12-06T16:00", time: "1–4pm", loc: "Bloom Collective, Raleigh", cost: "Free",
+      desc: "Holiday vendors and festive market.",
+      link: "https://raleighmomclub.com/events/holiday-market-bloom-collective", linkLabel: "Find details →" },
+    { cat: "festival", name: "Hanukkah Festival", start: "2026-12-06T14:00", end: "2026-12-06T17:00", time: "2–5pm", loc: "Jewish for Good, Durham", cost: "Free",
+      desc: "Hanukkah celebration with games, food, and community.",
+      link: "https://raleighmomclub.com/events/hanukkah-festival-durham", linkLabel: "Find details →" },
+    { cat: "festival", name: "Apex Chanukah Festival", start: "2026-12-06T15:30", end: "2026-12-06T17:00", time: "3:30–5pm", loc: "Apex", cost: "Free",
+      desc: "Chanukah celebration with gelt drop, fire show, concert, and kids' activities.",
+      link: "https://raleighmomclub.com/events/apex-chanukah-festival-2026", linkLabel: "Find details →" },
+    { cat: "festival", name: "Chanukah Parade and Menorah Lighting", start: "2026-12-06T14:30", end: "2026-12-06T16:00", time: "2:30pm", loc: "Lafayette Village, Raleigh", cost: "Free",
+      desc: "Community menorah lighting and Chanukah parade.",
+      link: "https://raleighmomclub.com/events/chanukah-parade-and-menorah-lighting-2026", linkLabel: "Find details →" },
+    { cat: "festival", name: "Fuquay-Varina Christmas Parade", start: "2026-12-06T16:00", end: "2026-12-06T17:30", time: "4pm", loc: "Fuquay-Varina", cost: "Free",
+      desc: "Holiday parade with floats and Santa.",
+      link: "https://raleighmomclub.com/events/fuquay-varina-christmas-parade-2026", linkLabel: "Find details →" },
+    { cat: "wolfpack", name: "NC State Women's Basketball vs. Davidson", start: "2026-12-06T18:00", end: "2026-12-06T20:00", time: "6pm", loc: "James T. Valvano Arena at Reynolds Coliseum, Raleigh", cost: "Free",
+      desc: "Home basketball game featuring NC State Women's Basketball.",
+      link: "https://gopack.com/sports/womens-basketball/schedule", linkLabel: "Learn more →" }
   ]
 
   // NC State sports + NC State Latinx Alumni Network events over the NEXT
@@ -501,11 +552,14 @@
   // appear, even if a date falls within this week's Fri/Sat/Sun. Never also
   // add one to FRIDAY/SATURDAY/SUNDAY above.
   const NC_STATE_AHEAD = [
-    { cat: "wolfpack", name: "NC State Men's Basketball vs. Elon", date: "Sat, Nov 28", start: "2026-11-28T12:00", end: "2026-11-28T14:00", time: "12pm", loc: "Lenovo Center, Raleigh", cost: "Tickets available",
-      desc: "Home game. Tickets via ACC Network Extra.",
-      link: "https://gopack.com/sports/mens-basketball/schedule", linkLabel: "Tickets →", preReg: false },
-    { cat: "wolfpack", name: "NC State Men's Basketball vs. South Carolina", date: "Tue, Dec 1", start: "2026-12-01T19:00", end: "2026-12-01T21:00", time: "7pm", loc: "Lenovo Center, Raleigh", cost: "Tickets available",
-      desc: "Home ACC/SEC Challenge game. Tickets via ACC Network.",
+    { cat: "wolfpack", name: "NC State Latinx Alumni Network: Velitas Howliday Social 2026", date: "Tue, Dec 8", start: "2026-12-08T18:00", end: "2026-12-08T21:00", time: "6–9pm", loc: "Cuya Cafe + Cocina, Raleigh", cost: "Free",
+      desc: "Decorate your own candle honoring Dia de las Velitas (Candles Day). Gather the NC State community around cultural awareness and connection.",
+      link: "https://events.blackthorn.io/en/amMUOeX7/g/Ndyhyj4APe/latinx-alumni-network-velitas-howliday-social-2026-5a34Vp225fB/overview", linkLabel: "Register →", preReg: true },
+    { cat: "wolfpack", name: "NC State Women's Basketball vs. Jacksonville", date: "Wed, Dec 9", start: "2026-12-09T19:00", end: "2026-12-09T21:00", time: "7pm", loc: "James T. Valvano Arena, Raleigh", cost: "Free",
+      desc: "Home game.",
+      link: "https://gopack.com/sports/womens-basketball/schedule", linkLabel: "Learn more →", preReg: false },
+    { cat: "wolfpack", name: "NC State Men's Basketball vs. UNCG", date: "Fri, Dec 11", start: "2026-12-11T19:00", end: "2026-12-11T21:00", time: "7pm", loc: "Lenovo Center, Raleigh", cost: "Tickets available",
+      desc: "Home game.",
       link: "https://gopack.com/sports/mens-basketball/schedule", linkLabel: "Tickets →", preReg: false }
   ];
 
