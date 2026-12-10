@@ -1,7 +1,4 @@
 <title>Triangle Family Weekend Guide</title>
-<link rel="apple-touch-icon" href="icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Family Weekend">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap">
 <style>
@@ -475,95 +472,80 @@
   // NC State sports + NC State Latinx Alumni Network events NEVER go in
   // FRIDAY/SATURDAY/SUNDAY below, even if the date matches — they only ever
   // appear in NC_STATE_AHEAD further down, cat: "wolfpack".
-  const FRIDAY = [
-    { cat: "festival", name: "19th Annual St. Nicholas European Christmas Market", start: "2026-12-04T10:00", end: "2026-12-04T17:00", time: "10am–5pm", loc: "Raleigh", cost: "Free",
-      desc: "European-style Christmas market with vendor goods and holiday cheer.",
-      link: "https://raleighmomclub.com/events/st-nicholas-european-christmas-market-2026", linkLabel: "Find details →" },
-    { cat: "play", name: "Jurassic Quest", start: "2026-12-04T13:00", end: "2026-12-04T18:00", time: "1–6pm", loc: "NC State Fairgrounds, Raleigh", cost: "$26",
-      desc: "Dinosaur-themed adventure park with interactive displays and activities.",
-      link: "https://raleighmomclub.com/events/jurassic-quest-raleigh", linkLabel: "Find details →" },
-    { cat: "festival", name: "Apex Tree Lighting and Christmas Parade", start: "2026-12-04T16:30", end: "2026-12-04T19:00", time: "4:30–7pm", loc: "Apex", cost: "Free",
-      desc: "Community tree lighting ceremony followed by holiday parade.",
-      link: "https://raleighmomclub.com/events/apex-tree-lighting-ceremony", linkLabel: "Find details →" },
-    { cat: "festival", name: "Light Up Main: Garner Annual Tree Lighting", start: "2026-12-04T17:00", end: "2026-12-04T20:00", time: "5–8pm", loc: "Downtown Garner", cost: "Free",
-      desc: "Downtown tree lighting celebration with community festive fun.",
-      link: "https://raleighmomclub.com/events/light-up-main-garner-annual-tree-lighting-2026", linkLabel: "Find details →" },
-    { cat: "play", name: "Wendell Wonderland", start: "2026-12-04T17:00", end: "2026-12-04T21:00", time: "5–9pm", loc: "Raleigh", cost: "Free",
-      desc: "Holiday lights and festive activities in the Wendell area.",
-      link: "https://raleighmomclub.com/events/wendell-wonderland", linkLabel: "Find details →" }
-  ]
-
-  const SATURDAY = [
-    { cat: "play", name: "Jurassic Quest", start: "2026-12-05T08:00", end: "2026-12-05T20:00", time: "8am–8pm", loc: "NC State Fairgrounds, Raleigh", cost: "$26",
-      desc: "Dinosaur adventure park open all day Saturday.",
-      link: "https://raleighmomclub.com/events/jurassic-quest-raleigh", linkLabel: "Learn more →" },
-    { cat: "festival", name: "Cary Tree Lighting Ceremony and Victorian Christmas", start: "2026-12-05T09:00", end: "2026-12-05T20:00", time: "9am–8pm", loc: "Cary", cost: "Free",
-      desc: "Holiday tree lighting with Victorian-themed Christmas celebration and activities.",
-      link: "https://raleighmomclub.com/events/cary-tree-lighting-ceremony-and-victorian-christmas", linkLabel: "Find details →" },
-    { cat: "market", name: "Scandinavian Christmas Fair", start: "2026-12-05T10:00", end: "2026-12-05T17:00", time: "10am–5pm", loc: "Raleigh", cost: "$10",
-      desc: "Scandinavian crafts, goods, and holiday traditions market.",
-      link: "https://raleighmomclub.com/events/scandinavian-christmas-fair", linkLabel: "Find details →" },
-    { cat: "festival", name: "Wilson Christmas Parade", start: "2026-12-05T11:00", end: "2026-12-05T12:30", time: "11am–12:30pm", loc: "Downtown Wilson", cost: "Free",
-      desc: "Holiday parade with floats, music, and Santa.",
-      link: "https://raleighmomclub.com/events/wilson-christmas-parade", linkLabel: "Find details →" },
-    { cat: "market", name: "Raleigh Retro Gamers' Holiday Market", start: "2026-12-05T12:00", end: "2026-12-05T17:00", time: "12–5pm", loc: "Raleigh", cost: "Free",
-      desc: "Retro gaming collectibles and holiday market.",
-      link: "https://raleighmomclub.com/events/raleigh-retro-gamers-holiday-market", linkLabel: "Find details →" },
-    { cat: "market", name: "Farm Holiday Craft Festival", start: "2026-12-05T12:00", end: "2026-12-05T16:00", time: "12–4pm", loc: "UNC Faculty Club, Durham", cost: "Free",
-      desc: "Handcrafted holiday items and festive crafts market.",
-      link: "https://raleighmomclub.com/events/farm-holiday-craft-festival", linkLabel: "Find details →" },
-    { cat: "market", name: "Dorothea Dix Teen Vender Holiday Market", start: "2026-12-05T14:00", end: "2026-12-05T17:00", time: "2–5pm", loc: "Fountain Plaza, Raleigh", cost: "Free",
-      desc: "Teen vendors showcase handmade holiday gifts and crafts.",
-      link: "https://raleighmomclub.com/events/dorothea-dix-teen-vender-holiday-market", linkLabel: "Find details →" },
-    { cat: "arts", name: "Cary Ballet Company - The Nutcracker", start: "2026-12-05T11:00", end: "2026-12-05T13:00", time: "11am", loc: "A.J. Fletcher Opera Theater, Raleigh", cost: "$41.47–$65.47",
+    const FRIDAY = [
+    { cat: "festival", name: "Moore Square Winterfaire", start: "2026-12-11T17:00", end: "2026-12-13T21:00", time: "5–9pm (Fri), all day Sat–Sun", loc: "Moore Square, Raleigh", cost: "Free",
+      desc: "Triangle's premier holiday market with 40+ local vendors, live music, food, and Santa photos.",
+      link: "https://www.mooressquarepark.org/winterfaire", linkLabel: "Learn more →" },
+    { cat: "arts", name: "Carolina Ballet: The Nutcracker 2026", start: "2026-12-11T19:00", end: "2026-12-11T21:00", time: "7pm", loc: "Memorial Auditorium at Martin Marietta Center for the Performing Arts, Raleigh", cost: "$20–$60",
       desc: "Classic holiday ballet performance.",
-      link: "https://raleighmomclub.com/events/cary-ballet-company-the-nutcracker", linkLabel: "Get tickets →" }
+      link: "https://raleighmomclub.com/events/carolina-ballet-the-nutcracker-2026", linkLabel: "Get tickets →", preReg: true },
+    { cat: "arts", name: "The Arts Center Family Show", start: "2026-12-11T19:30", end: "2026-12-11T20:30", time: "7:30pm", loc: "ArtsCenter, Carrboro", cost: "$5–$8",
+      desc: "Family-friendly performance.",
+      link: "https://artscenterlive.org", linkLabel: "Learn more →", preReg: true },
+    { cat: "arts", name: "Fuquay Varina Arts Center presents Nutcracker '26", start: "2026-12-11T19:00", end: "2026-12-11T21:00", time: "7pm", loc: "Fuquay-Varina Arts Center, Fuquay-Varina", cost: "$18–$25",
+      desc: "Holiday Nutcracker ballet.",
+      link: "https://fvartscenter.com", linkLabel: "Get tickets →", preReg: true }
   ]
 
-  const SUNDAY = [
-    { cat: "play", name: "Jurassic Quest", start: "2026-12-06T09:00", end: "2026-12-06T17:00", time: "9am–5pm", loc: "NC State Fairgrounds, Raleigh", cost: "$26",
-      desc: "Dinosaur park open Sunday with interactive activities.",
-      link: "https://raleighmomclub.com/events/jurassic-quest-raleigh", linkLabel: "Learn more →" },
-    { cat: "market", name: "Woodlake Handmade Holiday", start: "2026-12-06T10:00", end: "2026-12-06T15:00", time: "10am–3pm", loc: "Raleigh", cost: "Free",
-      desc: "Handmade holiday goods and artisan crafts market.",
-      link: "https://raleighmomclub.com/events/woodlake-handmade-holiday", linkLabel: "Find details →" },
-    { cat: "market", name: "Cary Underground Market", start: "2026-12-06T12:00", end: "2026-12-06T16:00", time: "Noon–4pm", loc: "Bond Brothers Beer Company, Cary", cost: "Free",
-      desc: "Local artisan market and community gathering.",
-      link: "https://raleighmomclub.com/events/cary-underground-market", linkLabel: "Find details →" },
-    { cat: "market", name: "Holiday Market", start: "2026-12-06T13:00", end: "2026-12-06T16:00", time: "1–4pm", loc: "Bloom Collective, Raleigh", cost: "Free",
-      desc: "Holiday vendors and festive market.",
-      link: "https://raleighmomclub.com/events/holiday-market-bloom-collective", linkLabel: "Find details →" },
-    { cat: "festival", name: "Hanukkah Festival", start: "2026-12-06T14:00", end: "2026-12-06T17:00", time: "2–5pm", loc: "Jewish for Good, Durham", cost: "Free",
-      desc: "Hanukkah celebration with games, food, and community.",
-      link: "https://raleighmomclub.com/events/hanukkah-festival-durham", linkLabel: "Find details →" },
-    { cat: "festival", name: "Apex Chanukah Festival", start: "2026-12-06T15:30", end: "2026-12-06T17:00", time: "3:30–5pm", loc: "Apex", cost: "Free",
-      desc: "Chanukah celebration with gelt drop, fire show, concert, and kids' activities.",
-      link: "https://raleighmomclub.com/events/apex-chanukah-festival-2026", linkLabel: "Find details →" },
-    { cat: "festival", name: "Chanukah Parade and Menorah Lighting", start: "2026-12-06T14:30", end: "2026-12-06T16:00", time: "2:30pm", loc: "Lafayette Village, Raleigh", cost: "Free",
-      desc: "Community menorah lighting and Chanukah parade.",
-      link: "https://raleighmomclub.com/events/chanukah-parade-and-menorah-lighting-2026", linkLabel: "Find details →" },
-    { cat: "festival", name: "Fuquay-Varina Christmas Parade", start: "2026-12-06T16:00", end: "2026-12-06T17:30", time: "4pm", loc: "Fuquay-Varina", cost: "Free",
-      desc: "Holiday parade with floats and Santa.",
-      link: "https://raleighmomclub.com/events/fuquay-varina-christmas-parade-2026", linkLabel: "Find details →" },
-    { cat: "wolfpack", name: "NC State Women's Basketball vs. Davidson", start: "2026-12-06T18:00", end: "2026-12-06T20:00", time: "6pm", loc: "James T. Valvano Arena at Reynolds Coliseum, Raleigh", cost: "Free",
-      desc: "Home basketball game featuring NC State Women's Basketball.",
-      link: "https://gopack.com/sports/womens-basketball/schedule", linkLabel: "Learn more →" }
+    const SATURDAY = [
+    { cat: "festival", name: "Moore Square Winterfaire", start: "2026-12-12T10:00", end: "2026-12-12T21:00", time: "10am–9pm", loc: "Moore Square, Raleigh", cost: "Free",
+      desc: "Holiday market, vendor goods, live music, Santa photos, and local food.",
+      link: "https://www.mooressquarepark.org/winterfaire", linkLabel: "Learn more →" },
+    { cat: "market", name: "6th Annual Holiday Market & Photos with Santa", start: "2026-12-12T10:00", end: "2026-12-12T15:00", time: "10am–3pm", loc: "New Hill Community Center, New Hill", cost: "Free",
+      desc: "Holiday market with vendor goods and Santa photos.",
+      link: "https://raleighmomclub.com/events/6th-annual-holiday-market-photos-with-santa-2026", linkLabel: "Find details →" },
+    { cat: "market", name: "Winter Wonderland Craft Fair and Holiday Food Drive", start: "2026-12-12T09:30", end: "2026-12-12T12:00", time: "9:30am–noon", loc: "Western Wake Farmers Market, Morrisville", cost: "Free",
+      desc: "Handmade crafts market with holiday food drive.",
+      link: "https://raleighmomclub.com/events/winter-wonderalnd-craft-fair-holiday-food-drive-western-wake", linkLabel: "Find details →" },
+    { cat: "market", name: "Raleigh's International Holiday Market", start: "2026-12-12T10:00", end: "2026-12-12T18:00", time: "10am–6pm", loc: "City Plaza, Raleigh", cost: "Free",
+      desc: "Holiday around the world with international vendors, food, and crafts.",
+      link: "https://raleighmomclub.com/events/raleigh-international-holiday-market-holiday-around-world", linkLabel: "Find details →" },
+    { cat: "arts", name: "Carolina Ballet: The Nutcracker 2026", start: "2026-12-12T10:00", end: "2026-12-12T12:00", time: "10am (matinee)", loc: "Memorial Auditorium, Raleigh", cost: "$20–$60",
+      desc: "Morning matinee performance.",
+      link: "https://raleighmomclub.com/events/carolina-ballet-the-nutcracker-2026", linkLabel: "Get tickets →", preReg: true }
+  ]
+
+    const SUNDAY = [
+    { cat: "festival", name: "Moore Square Winterfaire", start: "2026-12-13T10:00", end: "2026-12-13T21:00", time: "10am–9pm", loc: "Moore Square, Raleigh", cost: "Free",
+      desc: "Final day of Triangle's holiday market with vendors, music, food, and Santa.",
+      link: "https://www.mooressquarepark.org/winterfaire", linkLabel: "Learn more →" },
+    { cat: "festival", name: "Family Fun Sunday: Family Bingo", start: "2026-12-13T14:00", end: "2026-12-13T15:30", time: "2–3:30pm", loc: "Drakeford Library Complex, Carrboro", cost: "Free",
+      desc: "Family bingo game with prizes.",
+      link: "https://raleighmomclub.com/events/family-fun-sunday-series-family-bingo", linkLabel: "Learn more →" },
+    { cat: "arts", name: "Carolina Ballet: The Nutcracker 2026", start: "2026-12-13T14:00", end: "2026-12-13T16:00", time: "2pm (matinee)", loc: "Memorial Auditorium, Raleigh", cost: "$20–$60",
+      desc: "Afternoon matinee performance.",
+      link: "https://raleighmomclub.com/events/carolina-ballet-the-nutcracker-2026", linkLabel: "Get tickets →", preReg: true },
+    { cat: "market", name: "Triangle Craft Market", start: "2026-12-13T10:00", end: "2026-12-13T17:00", time: "10am–5pm", loc: "Various Triangle locations", cost: "Free",
+      desc: "Local artisan holiday crafts and gifts.",
+      link: "https://raleighmomclub.com/events", linkLabel: "Find details →" }
   ]
 
   // NC State sports + NC State Latinx Alumni Network events over the NEXT
   // MONTH (not just this Fri/Sat/Sun) — this is the ONLY place these ever
   // appear, even if a date falls within this week's Fri/Sat/Sun. Never also
   // add one to FRIDAY/SATURDAY/SUNDAY above.
-  const NC_STATE_AHEAD = [
-    { cat: "wolfpack", name: "NC State Latinx Alumni Network: Velitas Howliday Social 2026", date: "Tue, Dec 8", start: "2026-12-08T18:00", end: "2026-12-08T21:00", time: "6–9pm", loc: "Cuya Cafe + Cocina, Raleigh", cost: "Free",
-      desc: "Decorate your own candle honoring Dia de las Velitas (Candles Day). Gather the NC State community around cultural awareness and connection.",
-      link: "https://events.blackthorn.io/en/amMUOeX7/g/Ndyhyj4APe/latinx-alumni-network-velitas-howliday-social-2026-5a34Vp225fB/overview", linkLabel: "Register →", preReg: true },
-    { cat: "wolfpack", name: "NC State Women's Basketball vs. Jacksonville", date: "Wed, Dec 9", start: "2026-12-09T19:00", end: "2026-12-09T21:00", time: "7pm", loc: "James T. Valvano Arena, Raleigh", cost: "Free",
-      desc: "Home game.",
+    const NC_STATE_AHEAD = [
+    { cat: "wolfpack", name: "NC State Men's Basketball vs. UNCG", date: "Fri, Dec 11", start: "2026-12-11T19:00", end: "2026-12-11T21:00", time: "7pm", loc: "Lenovo Center, Raleigh", cost: "Free–$15",
+      desc: "Wolfpack home basketball game.",
+      link: "https://gopack.com/sports/mens-basketball/schedule", linkLabel: "Get tickets →", preReg: false },
+    { cat: "wolfpack", name: "NC State Women's Basketball vs. Navy", date: "Sun, Dec 20", start: "2026-12-20T12:00", end: "2026-12-20T14:00", time: "Noon", loc: "James T. Valvano Arena, Raleigh", cost: "Free–$15",
+      desc: "Wolfpack women's home basketball game.",
       link: "https://gopack.com/sports/womens-basketball/schedule", linkLabel: "Learn more →", preReg: false },
-    { cat: "wolfpack", name: "NC State Men's Basketball vs. UNCG", date: "Fri, Dec 11", start: "2026-12-11T19:00", end: "2026-12-11T21:00", time: "7pm", loc: "Lenovo Center, Raleigh", cost: "Tickets available",
-      desc: "Home game.",
-      link: "https://gopack.com/sports/mens-basketball/schedule", linkLabel: "Tickets →", preReg: false }
+    { cat: "wolfpack", name: "NC State Women's Basketball vs. Miami", date: "Thu, Dec 31", start: "2026-12-31T14:00", end: "2026-12-31T16:00", time: "2pm", loc: "James T. Valvano Arena, Raleigh", cost: "Free–$15",
+      desc: "Wolfpack women's home basketball game, New Year's Eve.",
+      link: "https://gopack.com/sports/womens-basketball/schedule", linkLabel: "Learn more →", preReg: false },
+    { cat: "wolfpack", name: "NC State Men's Basketball vs. Alabama A&M", date: "Tue, Dec 22", start: "2026-12-22T13:00", end: "2026-12-22T15:00", time: "1pm", loc: "Lenovo Center, Raleigh", cost: "Free–$15",
+      desc: "Wolfpack home basketball game.",
+      link: "https://gopack.com/sports/mens-basketball/schedule", linkLabel: "Get tickets →", preReg: false },
+    { cat: "wolfpack", name: "NC State Women's Basketball vs. Duke", date: "Sun, Jan 3", start: "2027-01-03T15:00", end: "2027-01-03T17:00", time: "3pm", loc: "James T. Valvano Arena, Raleigh", cost: "Free–$15",
+      desc: "Wolfpack women's home basketball game.",
+      link: "https://gopack.com/sports/womens-basketball/schedule", linkLabel: "Learn more →", preReg: false },
+    { cat: "wolfpack", name: "NC State Men's Basketball vs. Clemson", date: "Sun, Dec 29", start: "2026-12-29T13:00", end: "2026-12-29T15:00", time: "1pm", loc: "Lenovo Center, Raleigh", cost: "Free–$15",
+      desc: "Wolfpack home basketball game.",
+      link: "https://gopack.com/sports/mens-basketball/schedule", linkLabel: "Get tickets →", preReg: false },
+    { cat: "wolfpack", name: "NC State Men's Basketball vs. Pitt", date: "Sat, Jan 2", start: "2027-01-02T13:00", end: "2027-01-02T15:00", time: "1pm", loc: "Lenovo Center, Raleigh", cost: "Free–$15",
+      desc: "Wolfpack home basketball game, New Year's weekend.",
+      link: "https://gopack.com/sports/mens-basketball/schedule", linkLabel: "Get tickets →", preReg: false }
   ];
 
   const TZ_OFFSET = "-04:00";
