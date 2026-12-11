@@ -412,17 +412,17 @@
   </div>
 
   <section class="day" id="fri">
-    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Friday, Dec 11</div>
+    <div class="day-head" id="fri-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span><span class="day-label" id="fri-label">Friday</span></div>
     <div class="events" id="events-fri"></div>
   </section>
 
   <section class="day" id="sat">
-    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Saturday, Dec 12</div>
+    <div class="day-head" id="sat-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span><span class="day-label" id="sat-label">Saturday</span></div>
     <div class="events" id="events-sat"></div>
   </section>
 
   <section class="day" id="sun">
-    <div class="day-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span>Sunday, Dec 13</div>
+    <div class="day-head" id="sun-head"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2"><path d="M4 10h16M4 10a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"/><path d="M8 6V4M16 6V4"/></svg></span><span class="day-label" id="sun-label">Sunday</span></div>
     <div class="events" id="events-sun"></div>
   </section>
 
@@ -610,8 +610,30 @@
     }).join("");
   }
 
+  // Auto-generate day headers from event data to prevent date mismatches
+  function updateDayLabels() {
+    const days = [
+      { array: FRIDAY, labelId: "fri-label", dayName: "Friday" },
+      { array: SATURDAY, labelId: "sat-label", dayName: "Saturday" },
+      { array: SUNDAY, labelId: "sun-label", dayName: "Sunday" }
+    ];
+
+    days.forEach(day => {
+      if (day.array.length > 0) {
+        const firstEventDate = new Date(day.array[0].start);
+        const month = firstEventDate.toLocaleDateString("en-US", { month: "short" });
+        const date = firstEventDate.getDate();
+        const label = document.getElementById(day.labelId);
+        if (label) label.textContent = `${day.dayName}, ${month} ${date}`;
+      }
+    });
+  }
+
   renderEvents(FRIDAY, "events-fri");
   renderEvents(SATURDAY, "events-sat");
   renderEvents(SUNDAY, "events-sun");
   renderEvents(NC_STATE_AHEAD, "events-ncstate");
+
+  // Generate day headers automatically from event dates
+  updateDayLabels();
 </script>
